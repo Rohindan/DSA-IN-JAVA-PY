@@ -14,15 +14,17 @@ class Solution {
         if(head == null || head.next == null) return head;
 
         ListNode prev = null;
+        ListNode curr = head;
+        while(curr != null){
+            ListNode next = curr.next;
 
-        while(head != null){
-            ListNode next = head.next;
-            head.next = prev;
-            prev = head;
-            head = next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
         }
 
-        return prev;
+        head = prev;
 
+        return head;
     }
 }
