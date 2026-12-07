@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0349-intersection-of-two-arrays) |
+| [0503-next-greater-element-ii](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0704-binary-search) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1920-build-array-from-permutation](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/1920-build-array-from-permutation) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0234-palindrome-linked-list) |
+| [0503-next-greater-element-ii](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0503-next-greater-element-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -212,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0003-longest-substring-without-repeating-characters) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
