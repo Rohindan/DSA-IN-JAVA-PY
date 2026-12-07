@@ -5,7 +5,7 @@ class Solution {
 
         for(int i = 0; i < s.length(); i++){
             char ch = s.charAt(i);
-            
+
             if(ch == '(' || ch == '[' || ch == '{'){
                 st.push(ch);
             }
@@ -30,7 +30,6 @@ class Solution {
                 else{
                     st.pop();
                 }
-
             }
             else if(ch == '}'){
                 if(st.isEmpty()){
