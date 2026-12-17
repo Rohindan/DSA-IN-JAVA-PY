@@ -1,21 +1,21 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-        int current_Sum = nums[0];
-        int overAll_Sum = nums[0];
+        int currentSum = nums[0];
+        int overAllSum = nums[0];
 
         for(int i = 1; i < nums.length; i++){
-            if(current_Sum >= 0){
-                current_Sum += nums[i];
+            if(currentSum >= 0){
+                currentSum += nums[i];
             }
             else{
-                current_Sum = nums[i];
+                currentSum = nums[i];
             }
 
-            if(current_Sum > overAll_Sum){
-                overAll_Sum = current_Sum;
+            if(currentSum > overAllSum){
+                overAllSum = currentSum;
             }
         }
 
-        return overAll_Sum;
+        return overAllSum;
     }
 }
