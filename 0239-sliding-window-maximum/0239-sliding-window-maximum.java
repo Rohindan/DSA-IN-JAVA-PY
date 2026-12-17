@@ -3,8 +3,7 @@ class Solution {
         
         int[] nge = new int[nums.length];
         Stack<Integer> st = new Stack<>();
-        
-        st.push(nums.length-1);
+        st.push(nums.length - 1);
         nge[nums.length - 1] = nums.length;
 
         for(int i = nums.length - 2; i >= 0; i--){
@@ -18,29 +17,20 @@ class Solution {
             else{
                 nge[i] = st.peek();
             }
-
             st.push(i);
         }
 
-
-        int[] swm = new int[nums.length - k + 1];
+        int[] max_Sliding_Window = new int[nums.length - k + 1];
         int j = 0;
-
         for(int i = 0; i <= nums.length - k; i++){
-
             if(j < i){
                 j = i;
             }
-
             while(nge[j] < i + k){
                 j = nge[j];
             }
-
-            swm[i] = nums[j]; 
+            max_Sliding_Window[i] = nums[j];
         }
-
-        return swm;
-        
-
+        return max_Sliding_Window;
     }
 }
