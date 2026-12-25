@@ -4,7 +4,6 @@ class Solution {
         HashMap<Integer, Integer> map = new HashMap<>();
         for(int i = 0; i < nums.length; i++){
             int value = target - nums[i];
-
             if(map.containsKey(value)){
                 return new int[]{map.get(value), i};
             }
