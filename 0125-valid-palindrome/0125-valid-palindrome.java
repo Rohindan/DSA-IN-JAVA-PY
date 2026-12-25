@@ -1,21 +1,33 @@
 class Solution {
     public boolean isPalindrome(String s) {
-
-        StringBuilder ss = new StringBuilder();
         
-        for(int i = 0; i < s.length(); i++){
-            char ch = s.charAt(i);
-            if(Character.isLetterOrDigit(ch)){
+        if(s.isBlank()){
+            return true;
+        }
 
-                ss.append(Character.toLowerCase(ch));
+        String str = "";
+        for(int i = 0; i < s.length(); i++){
+            char result = s.charAt(i);
+            char ch = Character.toLowerCase(result);
+
+            if(Character.isLetterOrDigit(ch)){
+                str += String.valueOf(ch);
             }
         }
 
-        int left = 0;
-        int right = ss.length()-1;
+        if(str.isBlank() || str.isEmpty()){
+            return true;
+        }
+        if(str.length() == 1){
+            return true;
+        }
+
+        int left = 0; 
+        int right = str.length() - 1;
         while(left < right){
-            char ch1 = ss.charAt(left);
-            char ch2 = ss.charAt(right);
+            char ch1 = str.charAt(left);
+            char ch2 = str.charAt(right);
+
             if(ch1 != ch2){
                 return false;
             }
@@ -24,8 +36,6 @@ class Solution {
                 right--;
             }
         }
-
-        
 
         return true;
 
