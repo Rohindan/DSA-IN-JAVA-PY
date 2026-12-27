@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0054-spiral-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0319-bulb-switcher) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0647-palindromic-substrings) |
 | [0709-to-lower-case](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/0709-to-lower-case) |
 | [1768-merge-strings-alternately](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/1768-merge-strings-alternately) |
+| [3894-traffic-signal-color](https://github.com/Rohindan/DSA-IN-JAVA-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
