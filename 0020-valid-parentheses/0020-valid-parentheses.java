@@ -31,7 +31,7 @@ class Solution {
                     st.pop();
                 }
             }
-            else if(ch == '}'){
+            else{
                 if(st.isEmpty()){
                     return false;
                 }
