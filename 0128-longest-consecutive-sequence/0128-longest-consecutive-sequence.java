@@ -13,7 +13,6 @@ class Solution {
         }
 
         int max = 0;
-        int st = 0;
         for(int num : map.keySet()){
             if(map.get(num) == true){
                 int curr = num;
@@ -25,7 +24,6 @@ class Solution {
 
                 if(count > max){
                     max = count;
-                    st = curr;
                 }
             }
         }
