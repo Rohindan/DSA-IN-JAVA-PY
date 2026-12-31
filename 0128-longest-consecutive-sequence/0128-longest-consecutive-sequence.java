@@ -2,34 +2,35 @@ class Solution {
     public int longestConsecutive(int[] nums) {
         HashMap<Integer , Boolean> map = new HashMap<>();
 
-        for(int val : nums){
-            map.put(val , true);
+        for(int num : nums){
+            map.put(num, true);
         }
 
-        for(int val : nums){
-            if(map.containsKey(val - 1)){
-                map.put(val , false);
+        for(int num : nums){
+            if(map.containsKey(num - 1)){
+                map.put(num, false);
             }
         }
 
-        int ml = 0;
-        for(int val : map.keySet()){
-            if(map.get(val) == true){
-                int tl = 1;
-                int tsl = val;
+        int max = 0;
+        int st = 0;
+        for(int num : map.keySet()){
+            if(map.get(num) == true){
+                int curr = num;
+                int count = 1;
 
-                while(map.containsKey(tsl + tl)){
-                    tl++;
+                while(map.containsKey(curr + count)){
+                    count++;
                 }
 
-            if(tl > ml){
-                ml = tl;
-            }
-                
+                if(count > max){
+                    max = count;
+                    st = curr;
+                }
             }
         }
 
-        return ml;
 
+        return max;
     }
 }
